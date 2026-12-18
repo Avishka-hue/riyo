@@ -1,0 +1,1 @@
+var e=`riyo-list`,t=()=>{try{let t=JSON.parse(localStorage.getItem(e)||`[]`);return Array.isArray(t)?t.filter(e=>e&&typeof e.code==`string`&&typeof e.name==`string`&&Number.isFinite(e.qty)):[]}catch{return[]}},n=t=>{try{localStorage.setItem(e,JSON.stringify(t))}catch{}dispatchEvent(new CustomEvent(`riyo-list`))};export{n,t};
